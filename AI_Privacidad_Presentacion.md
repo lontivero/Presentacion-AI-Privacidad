@@ -1,12 +1,4 @@
----
-title: "Inteligencia Artificial, Privacidad y Usabilidad"
-author: "Lucas Ontivero"
-institute: "Wasabi Wallet Maintainer"
-date: ""
-theme: "Madrid"
-colortheme: "default"
-aspectratio: 169
----
+
 # Inteligencia Artificial, Privacidad y Usabilidad
 
 
